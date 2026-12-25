@@ -10,7 +10,7 @@ export default defineConfig({
     hasTouch: true,
   },
   webServer: {
-    command: 'npm.cmd run preview -- --port 4173',
+    command: process.platform === 'win32' ? 'npm.cmd run preview -- --port 4173' : 'npm run preview -- --port 4173',
     port: 4173,
     reuseExistingServer: !process.env.CI,
   },
