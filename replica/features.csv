@@ -1,0 +1,23 @@
+feature,area,priority,original,clone,notes
+Pick a photo from device gallery,home,must,yes,yes,Capacitor Camera gallery picker on Android + file input fallback on web
+Capture a photo with camera,home,must,yes,yes,Capacitor Camera capture on Android + capture=environment input on web
+Display recent or sample preview card on home,home,must,yes,yes,Live Canvas preview card on Home linking directly into Studio
+Apply multiple procedural graphic effects in studio,studio,must,yes,yes,5 procedural Canvas effects: Dot Matrix / Stencil / Cutout / Optical / Riso Ink
+Stack more than one effect simultaneously,studio,must,yes,yes,Multi-effect stack toggle with layer order badges and per-layer tweaking
+Adjust effect intensity/mix with tactile tick slider,studio,must,yes,yes,Pointer + keyboard-accessible TickSlider (0..100)
+Clear or reset active edits on canvas,studio,must,yes,yes,Trash action clears active effect stack cleanly
+Export/download high-res composed PNG image,studio,must,yes,yes,Filesystem PNG export on Android + browser PNG download fallback
+Tweak effect form shapes (circle square star heart bug),tweak,must,yes,yes,5 geometric Form shapes in TweakSheet (S03)
+Tweak effect color from 9-color palette grid,tweak,must,yes,yes,9 contrast-verified ink colors in 3x3 grid
+Pick Color of the Day theme across app,theme,must,yes,yes,8 stacked theme cards updating Home / Streak / Android Widget
+Randomize scatter/seed pattern on canvas,studio,should,yes,yes,Deterministic mulberry32 seed reroll button in Studio
+Swap input photo directly inside studio,studio,should,yes,yes,Sample photo cycle button in Studio
+Daily usage streak counter with 30-bar waveform,streak,should,yes,yes,Local calendar YYYY-MM-DD streak tracker + 30-segment waveform
+Unlock secret note after 30-day streak,streak,should,yes,yes,Milestone message unlocks automatically at >=30 days
+Android Home Screen widget synced with Color of the Day,widget,should,yes,yes,Native Android AppWidgetProvider reading CapacitorStorage SharedPreferences
+Interactive effect layer order / per-layer tweak selection,studio,should,yes,yes,Layer pills inside TweakSheet when >1 effect is stacked
+Sample demo photos bundled for instant experimentation,home,could,yes,yes,3 clean-room procedural Canvas demo scenes
+Undo/redo history stack in studio,studio,could,yes,no,not yet implemented in v1
+Share exported graphic directly via Android share sheet,studio,could,yes,yes,Share2 button invoking @capacitor/share with exported URI
+iOS WidgetKit and visionOS support,platform,could,yes,skip,iOS-exclusive Apple platform targets replaced by Android AppWidget
+Original brand mark and developer personal copy,brand,must,yes,skip,replaced with original open-source brand identity in replica-brand
