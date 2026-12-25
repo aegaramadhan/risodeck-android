@@ -44,7 +44,7 @@ export const THEME_COLORS: ThemeColorDef[] = [
     bgHex: '#0a0a0c',
     textHex: '#f5f5f2',
     mutedTextHex: '#a1a1aa',
-    glowHex: '#3b5bdb',
+    glowHex: '#0f766e',
   },
   {
     id: 'sky',
@@ -60,7 +60,7 @@ export const THEME_COLORS: ThemeColorDef[] = [
     bgHex: '#2f45c9',
     textHex: '#ffffff',
     mutedTextHex: '#e0e7ff',
-    glowHex: '#3b5bdb',
+    glowHex: '#2563eb',
   },
   {
     id: 'crimson',

@@ -57,7 +57,7 @@ export function StreakScreen({ theme, streak, onBack }: StreakScreenProps) {
               textTransform: 'none',
             }}
           >
-            {days === 1 ? 'day creating in PocketFX' : 'days creating in PocketFX'}
+            {days === 1 ? 'day creating in RisoDeck' : 'days creating in RisoDeck'}
           </p>
         </div>
 

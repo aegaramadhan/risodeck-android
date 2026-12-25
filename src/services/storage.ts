@@ -1,9 +1,9 @@
 import { Preferences } from '@capacitor/preferences';
 import type { SavedProjectMeta, StreakState, ThemeColorId } from '../types/studio';
 
-const THEME_KEY = 'pocketfx_theme_color';
-const STREAK_KEY = 'pocketfx_streak_state';
-const PROJECT_KEY = 'pocketfx_last_project';
+const THEME_KEY = 'risodeck_theme_color';
+const STREAK_KEY = 'risodeck_streak_state';
+const PROJECT_KEY = 'risodeck_last_project';
 
 /** Returns local calendar date formatted as YYYY-MM-DD. */
 export function toLocalDateKey(date = new Date()): string {

@@ -1,8 +1,8 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">PocketFX</string>
-    <string name="title_activity_main">PocketFX</string>
-    <string name="package_name">io.github.pocketfx.studio</string>
-    <string name="custom_url_scheme">io.github.pocketfx.studio</string>
+    <string name="app_name">RisoDeck</string>
+    <string name="title_activity_main">RisoDeck</string>
+    <string name="package_name">io.github.risodeck.studio</string>
+    <string name="custom_url_scheme">io.github.risodeck.studio</string>
     <string name="widget_name">Color &amp; Streak Widget</string>
 </resources>

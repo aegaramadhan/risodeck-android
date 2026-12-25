@@ -1,4 +1,4 @@
-package io.github.pocketfx.studio;
+package io.github.risodeck.studio;
 
 import android.app.PendingIntent;
 import android.appwidget.AppWidgetManager;
@@ -15,8 +15,8 @@ import java.util.Map;
 public class MoodWidgetProvider extends AppWidgetProvider {
 
     private static final String PREFS_NAME = "CapacitorStorage";
-    private static final String KEY_THEME = "pocketfx_theme_color";
-    private static final String KEY_STREAK = "pocketfx_streak_state";
+    private static final String KEY_THEME = "risodeck_theme_color";
+    private static final String KEY_STREAK = "risodeck_streak_state";
 
     private static final Map<String, String> THEME_HEX = new HashMap<String, String>() {{
         put("obsidian", "#0A0A0C");

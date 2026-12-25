@@ -1,4 +1,4 @@
-package io.github.pocketfx.studio;
+package io.github.risodeck.studio;
 
 import com.getcapacitor.BridgeActivity;
 

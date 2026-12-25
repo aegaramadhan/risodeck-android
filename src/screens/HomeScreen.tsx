@@ -73,7 +73,7 @@ export function HomeScreen({
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
           <BrandMark color={theme.textHex} size={34} />
-          <span className="sr-only">PocketFX</span>
+          <span className="sr-only">RisoDeck</span>
         </div>
 
         <button

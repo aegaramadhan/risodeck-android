@@ -156,7 +156,7 @@ export function App() {
     const out = document.createElement('canvas');
     renderComposition(sourceCanvas, out, layers, seed);
     const dataUrl = out.toDataURL('image/png');
-    const filename = `pocketfx-${Date.now()}.png`;
+    const filename = `risodeck-${Date.now()}.png`;
 
     try {
       await exportPngToDevice(dataUrl, filename, shareAfter);
