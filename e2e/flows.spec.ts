@@ -28,14 +28,14 @@ test.describe('RisoDeck E2E & Accessibility Suite', () => {
     });
 
     await page.goto('/');
-    await expect(page.getByRole('button', { name: /open current experiment in studio/i })).toBeVisible();
+    await expect(page.getByRole('button', { name: /open studio/i })).toBeVisible();
     await assertCleanA11y(page, 'S01 Home');
 
     // Capture S01 screenshot for visual layout diff
     await page.screenshot({ path: path.join(CLONE_SCREENS_DIR, 'S01.png') });
 
     // Enter Studio (S02)
-    await page.getByRole('button', { name: /open current experiment in studio/i }).click();
+    await page.getByRole('button', { name: /open studio/i }).click();
     await expect(page.getByRole('slider', { name: /effect mix intensity/i })).toBeVisible();
     await assertCleanA11y(page, 'S02 Studio');
     await page.screenshot({ path: path.join(CLONE_SCREENS_DIR, 'S02.png') });
@@ -48,7 +48,7 @@ test.describe('RisoDeck E2E & Accessibility Suite', () => {
 
     // Select Star form & Ultramarine color, close via Escape
     await page.getByRole('button', { name: 'Form: Star' }).click();
-    await page.getByRole('button', { name: 'Color: Ultramarine' }).click();
+    await page.getByRole('button', { name: 'Ultramarine' }).click();
     await page.keyboard.press('Escape');
     await expect(page.getByRole('dialog')).toBeHidden();
 
@@ -90,14 +90,14 @@ test.describe('RisoDeck E2E & Accessibility Suite', () => {
 
   test('F01-E2: Upload a custom image via library input', async ({ page }) => {
     await page.goto('/');
-    // Upload S01.png as a test photo into library file input
     const fileInput = page.getByLabel('Upload photo from library');
     await fileInput.setInputFiles(path.join(process.cwd(), 'replica', 'screens', 'S01.png'));
     await expect(page.getByRole('slider', { name: /effect mix intensity/i })).toBeVisible();
   });
 
   test('F03: Streak tracker displays progress and 30-day unlocked state', async ({ page }) => {
-    await page.addInitScript(() => {
+    await page.goto('/');
+    await page.evaluate(() => {
       window.localStorage.setItem(
         'risodeck_streak_state',
         JSON.stringify({
@@ -108,7 +108,7 @@ test.describe('RisoDeck E2E & Accessibility Suite', () => {
         })
       );
     });
-    await page.goto('/');
+    await page.reload();
     await page.getByRole('button', { name: /daily streak: 26 of 30 days/i }).click();
     await expect(page.getByText('26', { exact: true })).toBeVisible();
     await expect(page.getByText(/reach 30 consecutive days/i)).toBeVisible();
@@ -137,15 +137,15 @@ test.describe('RisoDeck E2E & Accessibility Suite', () => {
 
   test('F04: Switch Color of the Day theme and persist across reload', async ({ page }) => {
     await page.goto('/');
-    await page.getByRole('button', { name: /active color of the day/i }).click();
+    await page.getByRole('button', { name: /color of the day/i }).click();
     await expect(page.getByRole('heading', { name: /pick a color of the day/i })).toBeVisible();
     await assertCleanA11y(page, 'S05 Theme Picker');
     await page.screenshot({ path: path.join(CLONE_SCREENS_DIR, 'S05.png') });
 
-    await page.getByRole('button', { name: /select vermilion theme/i }).click();
-    await expect(page.getByRole('button', { name: /active color of the day: vermilion/i })).toBeVisible();
+    await page.getByRole('button', { name: /vermilion/i }).click();
+    await expect(page.getByRole('button', { name: /vermilion.*color of the day/i })).toBeVisible();
 
     await page.reload();
-    await expect(page.getByRole('button', { name: /active color of the day: vermilion/i })).toBeVisible();
+    await expect(page.getByRole('button', { name: /vermilion.*color of the day/i })).toBeVisible();
   });
 });

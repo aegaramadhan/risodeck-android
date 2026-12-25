@@ -20,7 +20,7 @@ public class MoodWidgetProvider extends AppWidgetProvider {
 
     private static final Map<String, String> THEME_HEX = new HashMap<String, String>() {{
         put("obsidian", "#0A0A0C");
-        put("sky", "#0277BD");
+        put("sky", "#0369A1");
         put("cobalt", "#2F45C9");
         put("crimson", "#C81E1E");
         put("tangerine", "#C2410C");

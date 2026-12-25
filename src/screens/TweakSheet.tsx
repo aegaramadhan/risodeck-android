@@ -169,7 +169,6 @@ export function TweakSheet({
                 <button
                   key={swatch.id}
                   type="button"
-                  aria-label={`Color: ${swatch.label}`}
                   aria-pressed={active}
                   onClick={() => onChangeColor(swatch.id)}
                   style={{

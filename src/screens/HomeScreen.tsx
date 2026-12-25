@@ -79,7 +79,6 @@ export function HomeScreen({
         <button
           type="button"
           onClick={onOpenThemePicker}
-          aria-label={`Active color of the day: ${theme.label}. Tap to change color theme.`}
           style={{
             display: 'flex',
             flexDirection: 'column',
@@ -231,7 +230,6 @@ export function HomeScreen({
         <button
           type="button"
           onClick={onOpenStudio}
-          aria-label="Open current experiment in Studio"
           style={{
             flex: 1,
             minHeight: 240,

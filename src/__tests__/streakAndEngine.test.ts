@@ -69,6 +69,7 @@ describe('Engine PRNG and palette accessibility', () => {
     }
     for (const theme of THEME_COLORS) {
       expect(contrastRatio(theme.textHex, theme.bgHex), `Theme ${theme.id}`).toBeGreaterThanOrEqual(4.5);
+      expect(contrastRatio(theme.mutedTextHex, theme.bgHex), `Theme muted ${theme.id}`).toBeGreaterThanOrEqual(4.5);
     }
   });
 });

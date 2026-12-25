@@ -1,0 +1,73 @@
+{
+  "mode": "layout",
+  "original": {
+    "width": 200,
+    "height": 426
+  },
+  "clone": {
+    "width": 390,
+    "height": 844
+  },
+  "compared_at": {
+    "width": 200,
+    "height": 426
+  },
+  "height_delta_pct": 1.6,
+  "score": 22.8,
+  "verdict": "different",
+  "regions": [
+    {
+      "x": 0,
+      "y": 208,
+      "w": 192,
+      "h": 218,
+      "cells": 116,
+      "where": "bottom centre"
+    },
+    {
+      "x": 0,
+      "y": 64,
+      "w": 192,
+      "h": 192,
+      "cells": 74,
+      "where": "middle centre"
+    },
+    {
+      "x": 16,
+      "y": 0,
+      "w": 176,
+      "h": 96,
+      "cells": 34,
+      "where": "top centre"
+    },
+    {
+      "x": 144,
+      "y": 0,
+      "w": 16,
+      "h": 16,
+      "cells": 1,
+      "where": "top right"
+    },
+    {
+      "x": 176,
+      "y": 0,
+      "w": 16,
+      "h": 16,
+      "cells": 1,
+      "where": "top right"
+    },
+    {
+      "x": 160,
+      "y": 192,
+      "w": 16,
+      "h": 16,
+      "cells": 1,
+      "where": "middle right"
+    }
+  ],
+  "files": {
+    "original": "replica\\screens\\S02.png",
+    "clone": "replica\\clone-screens\\S02.png"
+  },
+  "diff_image": "replica\\diffs\\S02.png"
+}

@@ -27,7 +27,7 @@ export interface EffectDef {
 // Placeholder palette colors — finalized and contrast-checked during brand step.
 export const INK_COLORS: InkColorDef[] = [
   { id: 'obsidian', label: 'Ink Black', hex: '#141418', textHex: '#f5f5f2' },
-  { id: 'sky', label: 'Ice Cyan', hex: '#0284c7', textHex: '#ffffff' },
+  { id: 'sky', label: 'Ice Cyan', hex: '#0369a1', textHex: '#ffffff' },
   { id: 'cobalt', label: 'Ultramarine', hex: '#2f45c9', textHex: '#ffffff' },
   { id: 'crimson', label: 'Signal Red', hex: '#c81e1e', textHex: '#ffffff' },
   { id: 'tangerine', label: 'Solar Amber', hex: '#c2410c', textHex: '#ffffff' },
@@ -49,9 +49,9 @@ export const THEME_COLORS: ThemeColorDef[] = [
   {
     id: 'sky',
     label: 'Arctic Cyan',
-    bgHex: '#0277bd',
+    bgHex: '#0369a1',
     textHex: '#ffffff',
-    mutedTextHex: '#e0f2fe',
+    mutedTextHex: '#f0f9ff',
     glowHex: '#0284c7',
   },
   {

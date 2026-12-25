@@ -30,7 +30,6 @@ export function ThemeScreen({ activeThemeId, onSelectTheme }: ThemeScreenProps) 
               key={item.id}
               type="button"
               aria-pressed={isActive}
-              aria-label={`Select ${item.label} theme`}
               onClick={() => onSelectTheme(item.id)}
               style={{
                 backgroundColor: item.bgHex,
